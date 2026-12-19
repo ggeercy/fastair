@@ -18,7 +18,7 @@ TABLE OF CONTENTS
 
 */
 
-@import 'reset.css';
+@import 'https://cdn.jsdelivr.net/gh/ggeercy/fastair/reset.css';
 @import 'https://cdn.jsdelivr.net/gh/ggeercy/fastair/all.min.css';
 @import 'https://cdn.jsdelivr.net/gh/ggeercy/fastair/owl.carousel.min.css';
 @import 'https://cdn.jsdelivr.net/gh/ggeercy/fastair/owl.theme.default.css';
@@ -320,16 +320,6 @@ a {
 *       HEADER COVER
 *
 ***************************************/
-
-.wrapper-header-cover {
-  background-image: url('../images/bg-header.png');
-  background-repeat: no-repeat;
-  background-position: left top;
-  background-size: cover;
-  background-attachment: fixed;
-  height: 750px;
-  position: relative;
-}
 
 .wrapper-header-content {
   position: absolute;
